@@ -1,0 +1,10 @@
+venv/
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.streamlit/secrets.toml
+*.log
+uploads/
