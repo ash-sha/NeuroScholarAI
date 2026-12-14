@@ -1,9 +1,13 @@
 streamlit
 sentence-transformers
+ragas
+instructor
+openai
 chromadb
+pypdf
+ollama
 pymupdf
 pytesseract
-pillow
+Pillow
+torch
 groq
-torchvision
-pypdf
