@@ -8,7 +8,7 @@
 ![ChromaDB](https://img.shields.io/badge/Vector%20Database-ChromaDB-555555)
 ![RAGAS](https://img.shields.io/badge/Evaluation-RAGAS-555555)
 
-[Source code](https://github.com/ash-sha/NeuroScholarAI) · **Live demo:** to be added after deployment
+[Source code](https://github.com/ash-sha/NeuroScholarAI) · [Live demo](https://neuroscholarai.streamlit.app)
 
 ## 1. Overview
 
